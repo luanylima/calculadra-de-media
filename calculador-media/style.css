@@ -1,0 +1,84 @@
+/* Fundo fofinho em tom rosa pastel */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #ffeef2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Estrutura quadrada com altura mínima adaptável */
+.quadrado-calculadora {
+    background-color: #ffffff;
+    border: 4px solid #ffb3c1; /* Borda rosa */
+    padding: 35px 25px;
+    width: 400px; /* Largura maior */
+    min-height: 430px; /* Garante o formato quadrado sem prender o texto */
+    box-sizing: border-box;
+    text-align: center;
+    box-shadow: 0 8px 0px #ffb3c1; /* Sombra fofa sólida */
+}
+
+h1 {
+    color: #ff4d6d;
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+label {
+    color: #ff4d6d;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Inputs retos e maiores */
+input[type="number"] {
+    width: 80%;
+    padding: 8px;
+    font-size: 16px;
+    border: 2px solid #ffccd5;
+    text-align: center;
+    outline: none;
+}
+
+input[type="number"]:focus {
+    border-color: #ff4d6d;
+}
+
+/* Botão quadrado e chamativo */
+button {
+    background-color: #ff4d6d;
+    color: white;
+    border: none;
+    padding: 12px 0;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 85%;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background-color: #ff758f;
+}
+
+/* Resultado com espaçamento interno controlado */
+#resultado {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 0;
+    line-height: 1.4;
+}
+
+/* Cores de status bem vivas e diretas */
+.aprovado {
+    color: #008000 !important; /* Verde Puro */
+}
+
+.reprovado {
+    color: #ff0000 !important; /* Vermelho Puro */
+}
